@@ -13,5 +13,5 @@ Export-PfxCertificate -cert $cert -FilePath $certPath -Password $password
 ```powershell
 certutil -dump $certPath
 ```
-2) copy appsettings.example.json to appsettings.json and change **DefaultConnection**, **AuthCertificateBase64**, **AuthCertificatePassword**
-3) copy seedconfig.example.json to seedconfig.json and change **AdministratorEmail**, **AdministratorPassword**
+2) copy `appsettings.example.json` to `appsettings.json` and change `DefaultConnection`, `AuthCertificateBase64`, `AuthCertificatePassword`
+3) copy `seedconfig.example.json` to `seedconfig.json` and change `AdministratorEmail`, `AdministratorPassword`
